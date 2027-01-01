@@ -262,3 +262,4 @@ Lo escribe `scripts/daily-case/run.ts` en cada ejecución (publicación o fallba
 - 2026-12-31T17:48:50.159Z · 2026-12-31: sin credenciales de Anthropic; se muestra el caso del banco (fallback)
 - 2027-01-01T13:33:48.845Z · 2027-01-01: sin credenciales de Anthropic; se muestra el caso del banco (fallback)
 - 2027-01-01T15:44:59.604Z · 2027-01-01: sin credenciales de Anthropic; se muestra el caso del banco (fallback)
+- 2027-01-01T18:05:45.142Z · 2027-01-01: sin credenciales de Anthropic; se muestra el caso del banco (fallback)
